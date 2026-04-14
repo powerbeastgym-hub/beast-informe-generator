@@ -1,0 +1,9 @@
+[build]
+  # No hay un proceso de build, solo desplegar archivos estáticos
+  publish = "."
+
+[[redirects]]
+  # Redirige las llamadas a la API a las funciones de Netlify
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200

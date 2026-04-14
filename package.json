@@ -1,0 +1,9 @@
+{
+  "name": "beast-informe-app",
+  "version": "1.0.0",
+  "description": "Generador de informes antropométricos para Beast Wellness Club.",
+  "dependencies": {
+    "chrome-aws-lambda": "^10.1.0",
+    "puppeteer-core": "^10.1.0"
+  }
+}
